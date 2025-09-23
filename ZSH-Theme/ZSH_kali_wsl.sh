@@ -578,7 +578,7 @@ if is_wsl; then
 # Additional WSL Setup Instructions
 
 ## Font Installation
-1. Download JetBrainsMono Nerd Font from: https://github.com/ryanoasis/nerd-fonts/releases/download/v3.1.1/JetBrainsMono.zip
+1. Download JetBrainsMono Nerd Font from: https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/JetBrainsMono.zip
 2. Extract the ZIP file in Windows
 3. Select all font files, right-click, and choose "Install"
 
